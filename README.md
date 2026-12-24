@@ -104,13 +104,20 @@ Temel 24 deneyin (4 veri seti × 6 mimari) ötesine geçmek için aşağıdaki e
 ucak-motoru-rul-tahmini-autoencoder-etkisi/
 │
 ├── dataset/
-│   ├── FD001/
-│   ├── FD002/
-│   ├── FD003/
-│   └── FD004/
+│   └── CMAPSSData.zip                    # NASA C-MAPSS veri seti arşivi
 │
 ├── docs/
+│   ├── NASA CMAPSS RUL Prediction (...)  # Proje sunumu / kapsamlı rapor
+│   ├── autoencoder_destekli.pdf          # Autoencoder destekli modellerin raporu
+│   ├── autoencoder_desteksiz.pdf         # Temel (AE'siz) modellerin raporu
+│   ├── on_calisma_raporu.pdf             # Ön çalışma raporu
+│   └── pca_lionVSadam.pdf                # PCA ve Lion vs Adam karşılaştırma raporu
 │
-├── notebooks/        # Temel modeller, Ablation Study, PCA ve Lion deney notebook'ları
+├── notebooks/
+│   ├── autoencoder_destekli.ipynb        # AE-LSTM, AE-GRU, AE-CNN-BiGRU-Attention
+│   ├── autoencoder_desteksiz.ipynb       # CNN, LSTM, GRU
+│   ├── cmapss_all_results.ipynb          # Tüm sonuçların birleştirilmesi ve analizi
+│   ├── fd001vefd003icin_bilesen_analiz... # FD001 & FD003 bileşen (ablation) analizi
+│   └── pca_lionVSadam.ipynb              # PCA ve Lion vs Adam deneyleri
 │
 └── README.md
